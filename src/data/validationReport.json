@@ -1,0 +1,144 @@
+{
+  "source": "JAINUNIVERSITY_QB300.xlsx",
+  "sheet": "AI IN LEADERSHIP AND GOVERNANCE",
+  "generatedAt": "2026-12-02T14:18:38.331Z",
+  "valid": true,
+  "totals": {
+    "questions": 320,
+    "byModule": {
+      "Module 1": 40,
+      "Module 2": 40,
+      "Module 3": 40,
+      "Module 4": 40,
+      "Module 5": 40,
+      "Module 6": 40,
+      "Module 7": 40,
+      "Module 8": 40
+    },
+    "byCourseOutcome": {
+      "CO1": 80,
+      "CO2": 80,
+      "CO3": 80,
+      "CO4": 80
+    },
+    "byBloomsLevel": {
+      "L1": 77,
+      "L2": 243
+    },
+    "byAnswerLetter": {
+      "D": 80,
+      "A": 80,
+      "B": 80,
+      "C": 80
+    }
+  },
+  "checks": [
+    {
+      "name": "Total questions = 320",
+      "ok": true,
+      "detail": "320"
+    },
+    {
+      "name": "Unique SL IDs",
+      "ok": true,
+      "detail": "320 unique (SL 1–320)"
+    },
+    {
+      "name": "8 modules",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "Module 1 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 2 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 3 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 4 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 5 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 6 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 7 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "Module 8 has 40",
+      "ok": true,
+      "detail": "40"
+    },
+    {
+      "name": "CO1 has 80",
+      "ok": true,
+      "detail": "80"
+    },
+    {
+      "name": "CO2 has 80",
+      "ok": true,
+      "detail": "80"
+    },
+    {
+      "name": "CO3 has 80",
+      "ok": true,
+      "detail": "80"
+    },
+    {
+      "name": "CO4 has 80",
+      "ok": true,
+      "detail": "80"
+    },
+    {
+      "name": "L1 has 77",
+      "ok": true,
+      "detail": "77"
+    },
+    {
+      "name": "L2 has 243",
+      "ok": true,
+      "detail": "243"
+    },
+    {
+      "name": "Every question has 4 non-empty options",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Every answer key resolves to exactly one option",
+      "ok": true,
+      "detail": "0 unresolved"
+    },
+    {
+      "name": "Answer letter matches answer text for every question",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Subject code",
+      "ok": true,
+      "detail": "26SWGAI04/26SWOAI04"
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}
